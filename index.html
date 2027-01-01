@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>दीपांशु प्रजापति — CS स्टडी हब | Python (M1) &amp; Operating System (M2)</title>
+  <meta name="description" content="Deepanshu Prajapati का संपूर्ण UG Computer Application (2025-26) स्टडी पोर्टल — आसान हिंदी, एनिमेटेड कार्टून, M1 Python Programming, M2 Operating System, लाइव सिमुलेटर, सभी प्रैक्टिकल और शेयर ऑप्शन।" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-subject="python">
+  <a class="skip-link" href="#main-content">सीधे पाठ पर जाएँ</a>
+
+  <!-- Top Sticky Header -->
+  <header class="topbar" role="banner">
+    <div class="topbar-left">
+      <button type="button" class="icon-btn mobile-only" id="menu-toggle" aria-label="मेनू खोलें" aria-expanded="false" aria-controls="sidebar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <a href="#home" class="brand" id="brand-home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
+            <rect x="3" y="3" width="26" height="26" rx="8" fill="url(#dpGrad)"/>
+            <text x="16" y="21" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans,sans-serif" font-size="13" font-weight="800">DP</text>
+            <defs>
+              <linearGradient id="dpGrad" x1="0" y1="0" x2="32" y2="32">
+                <stop stop-color="#4F46E5"/><stop offset="1" stop-color="#0D9488"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <strong>दीपांशु प्रजापति</strong>
+          <small id="brand-sub">CS स्टडी हब • M1 &amp; M2</small>
+        </span>
+      </a>
+    </div>
+
+    <!-- PROMINENT SUBJECT SWITCHER: Python (M1) <-> Operating System (M2) -->
+    <div class="subject-switch" role="tablist" aria-label="विषय चुनें (Switch Subject)">
+      <button type="button" class="sw-btn active" role="tab" aria-selected="true" data-switch-subject="python" id="sw-python">
+        <span class="sw-ico" aria-hidden="true">🐍</span>
+        <span>Python <small class="hide-xs">(M1)</small></span>
+      </button>
+      <button type="button" class="sw-btn" role="tab" aria-selected="false" data-switch-subject="os" id="sw-os">
+        <span class="sw-ico" aria-hidden="true">🖥️</span>
+        <span>OS <small class="hide-xs">(M2)</small></span>
+      </button>
+    </div>
+
+    <div class="topbar-actions">
+      <button type="button" class="icon-btn" id="search-open" aria-label="खोजें (Ctrl+K)" title="खोजें (Ctrl+K)">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <button type="button" class="btn btn-tool hide-sm" id="quick-tools-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        <span id="quick-tools-label">कोड टूल्स</span>
+      </button>
+      <button type="button" class="btn btn-share" id="share-open-btn" aria-label="शेयर करें">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+        <span class="hide-sm">शेयर</span>
+      </button>
+      <button type="button" class="icon-btn hide-sm" id="pdf-btn" title="PDF सेव करें" aria-label="PDF सेव करें">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+      </button>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="डार्क या लाइट मोड बदलें" title="Theme बदलें">
+        <svg class="ico-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="ico-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="shell">
+    <!-- Left Navigation Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="अध्याय सूची">
+      <div class="sidebar-top">
+        <!-- Mobile / Quick Subject Switch inside Sidebar -->
+        <div class="sidebar-subject-tag" id="sidebar-subject-tag">M1 • Python Programming</div>
+        <div class="progress-card">
+          <div class="progress-card-row">
+            <span id="side-progress-title">Python प्रगति</span>
+            <strong id="side-progress-label">0 / 10</strong>
+          </div>
+          <div class="progress-bar"><div class="progress-bar-fill" id="side-progress-fill"></div></div>
+          <div class="font-row">
+            <span>अक्षर आकार</span>
+            <div>
+              <button type="button" class="mini-btn" id="font-dec" aria-label="अक्षर छोटे करें">अ-</button>
+              <button type="button" class="mini-btn" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav"></nav>
+
+      <div class="sidebar-bottom">
+        <button type="button" class="btn btn-primary btn-block" id="full-pdf-btn">इस विषय की PDF सेव करें</button>
+      </div>
+    </aside>
+    <div class="backdrop" id="sidebar-backdrop" hidden></div>
+
+    <!-- Main Content Area -->
+    <main class="main" id="main-content" tabindex="-1">
+      <div class="container" id="app-root"></div>
+      <footer class="footer">
+        <div class="container">
+          <p><strong>दीपांशु प्रजापति (Deepanshu Prajapati) — CS स्टडी हब</strong> · UG Computer Application (Session 2025-26) · M1 Python Programming &amp; M2 Operating System</p>
+          <p class="muted">100% आसान हिंदी + एनिमेटेड कार्टून + ऑफलाइन टूल्स + सिमुलेटर + सभी आधिकारिक प्रैक्टिकल। शॉर्टकट: <kbd>Ctrl</kbd>+<kbd>K</kbd> खोजें · <kbd>Esc</kbd> बंद करें</p>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Full Book Print Area -->
+  <div id="print-book" class="print-only"></div>
+
+  <!-- Global Search Modal -->
+  <div class="modal-backdrop" id="search-modal" hidden role="dialog" aria-modal="true" aria-labelledby="search-title">
+    <div class="modal">
+      <div class="modal-search-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" id="search-input" placeholder="दोनों विषयों में खोजें: Vedic, Panini, Deadlock, FCFS, Paging, RAID, OOP..." aria-label="खोजें" />
+        <button type="button" class="icon-btn" id="search-close" aria-label="खोज बंद करें"><kbd>Esc</kbd></button>
+      </div>
+      <div class="modal-sub" id="search-title">Python (M1) और Operating System (M2) — किसी भी अध्याय, प्रैक्टिकल या एरर पर जाएँ</div>
+      <div class="search-list" id="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Public Share & Publish Modal -->
+  <div class="modal-backdrop" id="share-modal" hidden role="dialog" aria-modal="true" aria-labelledby="share-modal-title">
+    <div class="modal share-modal">
+      <div class="modal-header">
+        <h2 id="share-modal-title">शेयर और पब्लिक करें — दीपांशु प्रजापति CS हब</h2>
+        <button type="button" class="icon-btn" id="share-close" aria-label="बंद करें">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted" style="margin-top:0;margin-bottom:10px;">अपना अध्याय, नोट्स या लिखा हुआ Python कोड दोस्तों व क्लास ग्रुप के साथ शेयर करें:</p>
+
+        <div class="share-box">
+          <strong>1. तुरंत शेयर लिंक कॉपी करें</strong>
+          <div class="share-link-row">
+            <input type="text" id="share-url-input" class="text-input" readonly aria-label="शेयर लिंक" />
+            <button type="button" class="btn btn-primary btn-sm" id="copy-share-link">कॉपी</button>
+          </div>
+          <small class="muted" id="share-note"></small>
+        </div>
+
+        <div class="share-quick-grid">
+          <button type="button" class="btn btn-wa" id="share-whatsapp">WhatsApp पर शेयर</button>
+          <button type="button" class="btn btn-tg" id="share-telegram">Telegram पर शेयर</button>
+          <button type="button" class="btn btn-secondary" id="share-native">मोबाइल / सिस्टम शेयर</button>
+          <button type="button" class="btn btn-secondary" id="share-download-py">कोड .py डाउनलोड</button>
+        </div>
+
+        <div class="publish-guide">
+          <h3>2. इस पूरी वेबसाइट को पब्लिक (इंटरनेट पर लाइव) कैसे करें?</h3>
+          <ol>
+            <li>अपना फोल्डर <code>d:\python-duniya</code> चुनें (इसमें <code>index.html</code> तैयार है)।</li>
+            <li><strong>Netlify Drop</strong>, <strong>GitHub Pages</strong>, या <strong>Vercel</strong> पर यह फोल्डर अपलोड करें।</li>
+            <li>तुरंत मुफ़्त <code>https://</code> पब्लिक लिंक मिल जाएगा जिसे पूरी क्लास में शेयर कर सकते हैं!</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Classic offline-safe scripts -->
+  <script src="cartoons.js"></script>
+  <script src="content-hindi-1.js"></script>
+  <script src="content-hindi-2.js"></script>
+  <script src="content-python-extra.js"></script>
+  <script src="content-os.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
